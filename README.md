@@ -36,7 +36,6 @@ How to Run
 1. Open the ".cpp" file in Dev-C++.
 2. Compile and run the program.
 3. Enter a number between 1 and 100.
-4. follow the hints until you guess the correct number.
-5. Follow the hints until you guess the correct number.
+4. Follow the hints until you guess the correct number.
 
-6. 
+ 
