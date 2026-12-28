@@ -1,10 +1,12 @@
 # -NUMBER-GUESSING-GAME
-##Number Guessing Game (C++)
+## Number Guessing Game (C++)
 
-##Project Overview
+## Project Overview
+
 This is a beginner-level Number Guessing Game developed using C++. The program generates a random number between 1 and 100, and the user tries to guess the correct number.
 
-##Features
+## Features
+
 - Random number generation
 - Number guessing between 1 and 100
 - High and low hints
@@ -12,7 +14,8 @@ This is a beginner-level Number Guessing Game developed using C++. The program g
 - Attempts counter
 - Winning message
 
-##Programming Concepts Used
+## Programming Concepts Used
+
 - Variables and data types
 - Random number generation
 - While loop
@@ -21,18 +24,22 @@ This is a beginner-level Number Guessing Game developed using C++. The program g
 - User input and output
 - Break statement
 
-##Libraries Used
+## Libraries Used
+
 - iostream
 - cstdlib
 - ctime
 
-##Language
+## Language
+
 C++
 
-##Project Purpose
+## Project Purpose
+
 This project was developed to practice loops, conditional statements, random number generation, and basic problem-solving skills in C++.
 
-How to Run
+## How to Run
+
 1. Open the ".cpp" file in Dev-C++.
 2. Compile and run the program.
 3. Enter a number between 1 and 100.
